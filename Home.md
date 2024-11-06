@@ -98,3 +98,6 @@ df.to_csv('path/to/df.csv')
 ```
 
 <p align="center">We ❤ open source</p>
+
+![image](https://github.com/user-attachments/assets/e42a431a-b048-4ef7-b7b5-332abfe845b4)
+
